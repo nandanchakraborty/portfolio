@@ -1,5 +1,21 @@
 export const projects = [
 	{
+		title: "AI Resume Parser",
+		description:
+			"Full-stack resume analysis platform that extracts resume data with OCR and Gemini AI, supports editing parsed fields, and matches candidates against job descriptions.",
+		tech: [
+			"React",
+			"TypeScript",
+			"NestJS",
+			"Google Gemini",
+			"Tesseract.js",
+			"PostgreSQL",
+			"Server-Sent Events",
+		],
+		githubUrl: "https://github.com/nandanchakraborty/AI-Resume-parser",
+	},
+
+	{
 		title: "Real-Time Whiteboard",
 		description:
 			"Collaborative browser-based whiteboard with live drawing, text annotations, shared boards, and JWT-authenticated teamwork.",
